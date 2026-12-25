@@ -853,5 +853,79 @@ Mulai dari langkah 1 sekarang, dan tunjukkan buktinya sebelum lanjut.</pre>
   render();
 })();
 </script>
+
+<!-- GOOGLE-LOGIN-DEA: Login Google (Google Identity Services). Sesi lokal client-side saja di localStorage; BUKAN verifikasi server. Isi GOOGLE_CLIENT_ID di bawah untuk mengaktifkan. -->
+<div id="google-login-dea" style="position:fixed;top:14px;right:14px;z-index:2147483000;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"></div>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script>
+(function(){
+  "use strict";
+  var GOOGLE_CLIENT_ID = "GANTI_DENGAN_GOOGLE_CLIENT_ID";
+  var DOMAIN = "museskill-id.vercel.app";
+  var STORAGE_KEY = "google-login-dea-museskill-id";
+  var box = document.getElementById("google-login-dea");
+  if (!box) return;
+  var pill = "display:inline-flex;align-items:center;gap:8px;background:rgba(17,24,39,.92);color:#f9fafb;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.25);text-decoration:none";
+  function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+  function loadSession(){
+    try{
+      var s = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
+      if (!s) return null;
+      if (s.exp && Date.now() >= s.exp * 1000){ localStorage.removeItem(STORAGE_KEY); return null; }
+      return s;
+    }catch(e){ return null; }
+  }
+  function renderUser(s){
+    box.innerHTML = '<span style="' + pill + ';cursor:default">'
+      + (s.picture ? '<img src="' + esc(s.picture) + '" alt="" width="22" height="22" style="border-radius:50%;display:block" referrerpolicy="no-referrer">' : '')
+      + '<span>' + esc(s.name || s.email || "Pengguna") + '</span>'
+      + '<button type="button" id="google-login-dea-out" style="background:transparent;border:0;color:#fca5a5;font:inherit;font-weight:700;cursor:pointer;padding:0">Keluar</button></span>';
+    document.getElementById("google-login-dea-out").onclick = function(){
+      localStorage.removeItem(STORAGE_KEY);
+      if (window.google && google.accounts && google.accounts.id) google.accounts.id.disableAutoSelect();
+      render();
+    };
+  }
+  function renderPlaceholder(){
+    box.innerHTML = '<button type="button" id="google-login-dea-btn" style="' + pill + '">Login Google</button>'
+      + '<div id="google-login-dea-msg" role="status" style="display:none;max-width:300px;margin-top:8px;background:rgba(17,24,39,.95);color:#f9fafb;border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:10px 12px;font-size:12.5px;line-height:1.5;box-shadow:0 4px 16px rgba(0,0,0,.25)"></div>';
+    document.getElementById("google-login-dea-btn").onclick = function(){
+      var m = document.getElementById("google-login-dea-msg");
+      m.textContent = "Login Google belum aktif di domain ini: Client ID OAuth untuk " + DOMAIN + " belum dikonfigurasi.";
+      m.style.display = m.style.display === "none" ? "block" : "none";
+    };
+  }
+  function onCredential(resp){
+    try{
+      var part = String(resp.credential || "").split(".")[1];
+      var json = decodeURIComponent(atob(part.replace(/-/g,"+").replace(/_/g,"/")).split("").map(function(c){return "%" + ("00" + c.charCodeAt(0).toString(16)).slice(-2);}).join(""));
+      var p = JSON.parse(json);
+      // Catatan: payload JWT hanya didecode di browser, tidak diverifikasi server.
+      var s = {name:p.name||"", email:p.email||"", picture:p.picture||"", exp:p.exp||0};
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(s));
+      renderUser(s);
+    }catch(e){ render(); }
+  }
+  function renderGis(tries){
+    if (window.google && google.accounts && google.accounts.id){
+      google.accounts.id.initialize({client_id: GOOGLE_CLIENT_ID, callback: onCredential});
+      box.innerHTML = "";
+      google.accounts.id.renderButton(box, {type:"standard", theme:"filled_black", shape:"pill", text:"signin_with", size:"medium"});
+    } else if (tries < 50){
+      setTimeout(function(){ renderGis(tries + 1); }, 200);
+    } else {
+      renderPlaceholder();
+    }
+  }
+  function render(){
+    var s = loadSession();
+    if (s){ renderUser(s); return; }
+    if (!GOOGLE_CLIENT_ID || GOOGLE_CLIENT_ID === "GANTI_DENGAN_GOOGLE_CLIENT_ID"){ renderPlaceholder(); return; }
+    renderGis(0);
+  }
+  render();
+})();
+</script>
+<!-- /GOOGLE-LOGIN-DEA -->
 </body>
 </html>
