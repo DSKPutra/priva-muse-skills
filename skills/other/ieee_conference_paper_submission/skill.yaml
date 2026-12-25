@@ -1,0 +1,32 @@
+name: ieee_conference_paper_submission
+title: IEEE Conference Paper Submission
+description: Prepare and submit IEEE conference papers that pass format preflight, with exact two column template, margins and gutter, justified references, readable tables, honest plagiarism and human checker reports, and verified venue recommendations carrying call for papers and EDAS or EasyChair links, deadlines and organisers.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:56096d5d-b9dd-448b-9b58-c57ebb247a7c
+  - message:338d9653-6865-486a-b7c5-17cc2b726376
+  - message:8e8ccdaa-075a-4aca-9c20-d7da82b54b72
+  - message:dadca13d-aade-487e-a67a-e5180310a9d8
+  - message:ac2d9172-bf83-4525-abf5-7bca5f0df5e4
+  - message:a15f427c-905e-4182-bf5c-b5c10ea02026
+  - message:2e7c7f84-a0e2-497b-8958-96394d1c9418
+  - message:f52ecbf6-617a-4622-8fe8-25da6849d23b
+  - message:7db2a7cd-3759-4821-b379-c6ae8d58c2ab
+  - message:0c1bc959-f294-42f7-9118-8be307b19e90
+  - message:2299826b-aee4-4883-93bd-f4db72ae8ca1
+  - message:45c1b3f1-4a46-4888-aa02-61b49ef8ced0
+  - message:40a9c3e6-7a81-4d29-9ff9-1cee93c373b9
+  - message:22140a60-a063-4bf4-80ac-fc6321dd37b0
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, every IEEE paper delivered is verified in the rendered PDF as A4 two column with margins and gutter above the checker minimum, justified references and readable tables, matching Word and PDF files with tidy names, and honest plagiarism and human checker scores from a named tool, and every venue recommendation arrives with verified IEEE status, open submission, call for papers and EDAS or EasyChair links, deadline, event date, organiser and track fit, with no correction needed for format, missing links or a closed venue.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-24 a set of IEEE papers needed correction all day. The template was still not two column, references were left aligned, tables and graphs overlapped, titles carried abbreviations and excess length, file names were hyphen heavy, and EDAS uploads failed on top margin and column gutter. Venue recommendations repeatedly arrived without links, deadlines or organisers, included venues that could no longer or not yet receive submissions, and left a double blind conflict unresolved. Plagiarism and human checker targets were pressed as guarantees. Skill search found generic paper writing skills and nothing covering IEEE format preflight, checker margins, honest originality reporting or verified venue bundles. This skill preflights the exact rendered file, sweeps user corrections across the whole set, reserves thesis material, reports actual checker scores, and only recommends venues verified as open with the full link bundle.'
+  review_after: 2027-01-24T00:00:00+00:00
+  reviewed_at: 2026-12-25T00:00:00+00:00
+  run_id: sirun_skill_improvement_2026_12_25
