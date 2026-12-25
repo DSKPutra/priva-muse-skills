@@ -1,0 +1,24 @@
+name: supplement_label_dose_reconciliation
+title: Supplement Label and Dose Reconciliation
+description: Reconcile a supplement dose and timing against the exact bottle label, daily upper limit, other sources, stock and cost before giving a final per person plan.
+category: Health and fitness
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:4bbd3ca0-6c79-461f-9bf3-d14edd5ac2c4
+  - message:assistant-msg-01a27fe6-768c-7064-9aa3-a37e570d87ab
+  - message:4a6b84f9-44d7-483c-83db-1a19feaba748
+  - message:9e5bb1d7-f643-49a3-b7c9-a7ebb02bff52
+  - message:8e0e7b94-9ffa-4fdf-9433-a4aed8f399e8
+  - message:cb5c230d-de44-4a93-bff2-8e0a79eca998
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, every supplement dose or timing answer states the amount per unit, the label directions and the total daily amount before recommending a schedule, reconciles any local label that splits the dose differently, and closes with verifiable per person, stock and cost arithmetic when those are asked for.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-16 the user asked whether a magnesium supplement was one or two tablets a day and when to take it (message:4bbd3ca0-6c79-461f-9bf3-d14edd5ac2c4). The reply asserted a two tablet serving from the brand label convention without first reconciling the bottle in hand (message:assistant-msg-01a27fe6-768c-7064-9aa3-a37e570d87ab), so the user pushed back twice, quoting local directions of one tablet once or twice a day (message:4a6b84f9-44d7-483c-83db-1a19feaba748) and then confirming 100 mg per tablet himself (message:9e5bb1d7-f643-49a3-b7c9-a7ebb02bff52). Only after that did the exchange reach the upper limit, a final per person and shared household count (message:8e0e7b94-9ffa-4fdf-9433-a4aed8f399e8) and cost per day from bottle prices (message:cb5c230d-de44-4a93-bff2-8e0a79eca998). This followed a similar dose recheck the previous day, so the repeatable gap is explanation order rather than the final dose. Skill search found no skill for supplement label reconciliation, and the shipped health review skill covers clinical records and visit preparation instead. This skill puts per unit amount, label directions and daily total first, then limit scope, timing trade-offs and closing arithmetic. Other signals were rejected. The two failed calls were a browser task owner change and a login advance failure inside the university portal sign in, which no skill can fix and which the proactive restart message handled correctly by not asking for a code before a new session waited. The live meeting introduction and follow up questions, the external access request flag and the calendar addition were all handled without correction. No managed skill or amendment was marked needs_review.'
+  review_after: 2027-01-15T20:38:00.000000+00:00
+  reviewed_at: 2026-12-16T20:38:00.000000+00:00
+  run_id: sirun_skill_improvement_2026_12_17

@@ -1,0 +1,31 @@
+name: bulk_email_history_import
+title: Bulk Email History Import
+description: Import receipt and transaction history from connected email accounts into an app or dataset with agreed scope, chunked checkpoints, honest daily quota probe discipline, shared mail budget priority over briefings and roundups, and a done and not yet completeness checklist.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-0c7455fe-bc64-766a-3296-d687109a048e
+  - message:3b5a2eb0-11dd-4cdd-88ad-17d5045b9efb
+  - message:d6b8d8f1-5791-4d94-9d21-abf76c5c5421
+  - message:41772c23-5466-461c-9747-ea0bcfe723d6
+  - message:410ae6a4-f0ca-479f-946d-83efcf25c46b
+  - message:1ea988bd-08e0-4a16-8265-a587ee7eb39d
+  - message:13b53ae7-69a1-47e5-90a5-8e8a397dff01
+  - message:assistant-msg-8d303f06-0eff-af23-8ca9-921a875af518
+  - message:ed7cad73-55f1-4e30-b281-bfa953f98276
+  - message:assistant-msg-01a295c6-14fd-7ef3-b455-6704bccaf024
+  - message:assistant-msg-ff84e939-059d-a0d9-4182-c95ae47a3aae
+  - message:f09c2614-b35d-4b4d-8407-6b97b5547c50
+  - message:assistant-msg-01a2993b-1efb-7114-8e45-e92489ee7e6c
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, every bulk email history import states its account and history scope before delivery, reports a done and not yet checklist with the oldest month reached without being asked, describes a provider limit by its actual reset behaviour instead of as a short pause, probes a daily or rolling quota at most once after a plausible reset instead of on a frequent retry scheduler, does not re-trigger on request while that quota stands, and leaves shared mail budget headroom for scheduled briefings and roundups.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-18 a personal finance app was delivered with an initial 60 day email import the user had not chosen (message:assistant-msg-0c7455fe-bc64-766a-3296-d687109a048e). He corrected the scope to all connected accounts and the full history (message:3b5a2eb0-11dd-4cdd-88ad-17d5045b9efb), then had to repeat that the data was unfinished several times (message:d6b8d8f1-5791-4d94-9d21-abf76c5c5421, message:41772c23-5466-461c-9747-ea0bcfe723d6, message:410ae6a4-f0ca-479f-946d-83efcf25c46b) and ask for a done and not yet checklist himself (message:1ea988bd-08e0-4a16-8265-a587ee7eb39d). The Gmail limit was described as a 30 minute scheduler pause, so he pointed out that 30 minutes had passed (message:13b53ae7-69a1-47e5-90a5-8e8a397dff01), and only later was it stated plainly that the daily quota was exhausted and repeated triggers did not help (message:assistant-msg-8d303f06-0eff-af23-8ca9-921a875af518). Skill search found no bulk email import skill, and the shipped financial planning skill covers reconciling spending for a decision rather than import completeness. This skill fixes scope before building, chunks by account and period with checkpoints, names the real limit behaviour, and reports the checklist unprompted. On 2026-12-21 the import was still probing on a 30 minute scheduler against the daily Gmail limit established on 18 December, with attempts recorded at 05:46, 14:46 and 22:16 WIB and the count unchanged at 174 transactions. When the user asked that morning to pull the data again (message:ed7cad73-55f1-4e30-b281-bfa953f98276) it was triggered again at once (message:assistant-msg-01a295c6-14fd-7ef3-b455-6704bccaf024) even though the quota made movement impossible, and he had to chase the update again that night (message:f09c2614-b35d-4b4d-8407-6b97b5547c50, message:assistant-msg-01a2993b-1efb-7114-8e45-e92489ee7e6c). The same shared budget starved the evening Gmail roundup for a third straight run, which stopped at the limit after reading part of one account and left the other five accounts and the window since 17 December unverified (message:assistant-msg-ff84e939-059d-a0d9-4182-c95ae47a3aae). The skill now bans frequent probing against a daily or rolling quota, makes the import the lowest priority user of the shared budget, and answers a pull again request from the checkpoint with the last attempt and next probe instead of re-triggering while the quota stands.'
+  review_after: 2027-01-20T18:44:00.000000+00:00
+  reviewed_at: 2026-12-21T18:44:00.000000+00:00
+  run_id: sirun_skill_improvement_2026_12_22

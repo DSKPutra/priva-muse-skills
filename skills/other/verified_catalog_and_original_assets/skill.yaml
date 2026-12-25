@@ -1,0 +1,24 @@
+name: verified_catalog_and_original_assets
+title: Verified Catalog and Original Assets
+description: Build a catalogue, directory or portfolio whose inclusion claims are verified at the source, with unverified entries kept in a clearly cautioned category and only original logos, badges and links shown, for journal and conference finders, credential halls of fame and media or speakership lists.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:e59256d7-c18d-49aa-a853-de792432d887
+  - message:3a79b572-43b1-48b2-b996-28d2f16e86af
+  - message:d3e63b97-51b2-41c3-b9d7-7d8fb318269b
+  - message:c39d2d7b-99a1-4ada-b153-3b9a7f014250
+  - message:b72868a1-4211-45ad-8024-5f26cf449d42
+  - message:6513cc52-bb98-4de2-b245-78691b0fffe5
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, every catalogue, directory or portfolio built on inclusion claims states its inclusion rule first, verifies each indexing, legitimacy or credential claim at a named source before placing an entry in a main category, keeps unverified entries in a separate cautioned category instead of deleting or dressing them as verified, shows only original logos and badges or an honest text placeholder, links every entry to its source, and reconciles counts against the source list before claiming completeness.
+    window_days: 30
+  needs_review: false
+  rationale: 'Catalogue and portfolio work was corrected on evidence quality: entries with unverified indexing sat in main categories, and shown certification badges were not the originals while project logos, news coverage and links were missing. This skill sets an inclusion rule, verifies each claim at the owning source, quarantines unverified entries in a cautioned category, shows only original assets or honest placeholders, and reconciles completeness against the source list.'
+  review_after: 2027-01-23 18:52:00+00:00
+  reviewed_at: 2026-12-23 18:52:00+00:00
+  run_id: sirun_skill_improvement_2026_12_24
