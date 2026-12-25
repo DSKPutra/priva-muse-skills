@@ -26,25 +26,30 @@ Kumpulan **3,399 skill Muse** yang terpasang di Muse milik DSKPutra, disusun per
 
 Daftar lengkap yang bisa dibaca mesin: [`catalog.json`](catalog.json).
 
-## Ambil satu skill
+## Cara ambil skill — Star & Fork dulu (wajib)
 
-Cara paling mudah: buka folder skill dari tabel kategori di atas, lalu unduh/salin foldernya.
+Skill di repo ini **tidak untuk diinstall langsung dari repo asal**. Syarat penggunaan dari pemilik repo:
 
-Ambil satu folder saja dengan sparse-checkout:
+1. **Beri Star** ke [DSKPutra/priva-muse-skills](https://github.com/DSKPutra/priva-muse-skills) — wajib.
+2. **Fork** repo itu ke akun GitHub kamu sendiri.
+3. Ambil/clone skill dari **fork kamu sendiri**, bukan dari repo asal.
+
+Ambil satu folder saja dari fork kamu dengan sparse-checkout (ganti `USERNAME` dengan username GitHub kamu):
 
 ```bash
-git clone --depth 1 --filter=blob:none --sparse https://github.com/DSKPutra/priva-muse-skills.git
+git clone --depth 1 --filter=blob:none --sparse https://github.com/USERNAME/priva-muse-skills.git
 cd priva-muse-skills
 git sparse-checkout set skills/<kategori>/<nama-skill>
 ```
 
-Atau unduh seluruh repo sebagai ZIP dari tombol **Code → Download ZIP** di GitHub.
+Catatan jujur: Star dan Fork adalah syarat penggunaan yang ditetapkan pemilik repo ini. Lisensi asal tiap skill impor tetap berlaku sesuai file `LICENSE`/atribusi di folder skill terkait.
 
 ## Pasang ke Muse
 
-1. Salin folder skill yang dipilih (yang berisi `SKILL.md`) ke folder custom skills Muse kamu.
-2. Baca `SKILL.md`-nya dulu sampai selesai.
-3. Minta Muse memakai skill itu untuk tugas yang relevan, atau sebut namanya secara eksplisit.
+1. Pastikan kamu sudah memberi Star dan Fork sesuai langkah di atas.
+2. Salin folder skill yang dipilih dari fork kamu (yang berisi `SKILL.md`) ke folder custom skills Muse kamu.
+3. Baca `SKILL.md`-nya dulu sampai selesai.
+4. Minta Muse memakai skill itu untuk tugas yang relevan, atau sebut namanya secara eksplisit.
 
 ## Keamanan — baca sebelum pakai
 
@@ -58,3 +63,11 @@ Atau unduh seluruh repo sebagai ZIP dari tombol **Code → Download ZIP** di Git
 - Sumber mayoritas: [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) — originals MIT, imports lisensi masing-masing per skill.
 - Skill lain yang dipasang terpisah tetap milik penulis/repo asalnya; lihat atribusi dan `LICENSE` di folder skill terkait.
 - Jika kamu penulis salah satu skill dan ingin atribusi diperbaiki atau skill dihapus dari mirror ini, buka issue di repo ini.
+
+## Copyright
+
+**Made by Dea Saka Kurnia Putra**
+
+© Dea Saka Kurnia Putra. Website, kurasi katalog, dan dokumentasi repo ini dilarang dicopy, didistribusikan, dimodifikasi, dan di-Reverse Engineering tanpa izin tertulis dari Dea Saka Kurnia Putra.
+
+Catatan lisensi: copyright di atas tidak mengklaim skill impor sebagai milik Dea Saka Kurnia Putra. Skill impor tetap milik penulis asalnya dan tunduk pada lisensi masing-masing; lihat atribusi dan `LICENSE` di folder skill terkait.

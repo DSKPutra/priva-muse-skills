@@ -83,12 +83,16 @@ footer{padding:30px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 </div>
 
 <section class="info">
-<h2>Cara ambil &amp; pasang</h2>
+<h2>Cara ambil &amp; pasang — Star &amp; Fork dulu (wajib)</h2>
+<p>Skill di sini <strong>tidak untuk diinstall langsung dari repo asal</strong>. Syarat penggunaan dari pemilik repo:</p>
 <ol>
-<li>Klik kartu skill, lalu salin perintah <em>sparse-checkout</em> untuk mengambil satu folder skill saja, atau buka foldernya di GitHub.</li>
-<li>Salin folder skill (yang berisi <code>SKILL.md</code>) ke folder custom skills Muse kamu.</li>
-<li>Baca <code>SKILL.md</code>-nya, lalu minta Muse memakai skill itu.</li>
+<li><strong>Beri Star</strong> ke <a href="https://github.com/DSKPutra/priva-muse-skills" target="_blank" rel="noopener">DSKPutra/priva-muse-skills</a> — wajib.</li>
+<li><strong>Fork</strong> repo itu ke akun GitHub kamu sendiri.</li>
+<li>Klik kartu skill, salin perintah <em>sparse-checkout</em>, lalu ambil/clone skill dari <strong>fork kamu sendiri</strong> (ganti <code>USERNAME</code> dengan username GitHub kamu).</li>
+<li>Salin folder skill (yang berisi <code>SKILL.md</code>) ke folder custom skills Muse kamu, baca isinya, lalu minta Muse memakai skill itu.</li>
 </ol>
+<p><a class="btn" href="https://github.com/DSKPutra/priva-muse-skills" target="_blank" rel="noopener">★ Beri Star</a> <a class="btn alt" href="https://github.com/DSKPutra/priva-muse-skills/fork" target="_blank" rel="noopener">Fork repo ini</a></p>
+<p>Catatan jujur: Star dan Fork adalah syarat penggunaan yang ditetapkan pemilik repo ini. Lisensi asal tiap skill impor tetap berlaku sesuai atribusi di folder skill terkait.</p>
 <div class="warn"><strong>Scan dulu sebelum pakai.</strong> Skill adalah instruksi untuk agen dan sebagian berasal dari pihak ketiga. Repo ini sengaja tidak menyertakan file executable/script, <code>.env</code>, dan binary. Skill bertanda “script tidak disertakan” mungkin tidak lengkap — ambil script-nya hanya dari repo asal setelah kamu periksa sendiri. Jangan jalankan installer/self-update tanpa memeriksa isinya.</div>
 </section>
 
@@ -99,7 +103,7 @@ footer{padding:30px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 </section>
 </main>
 
-<footer><div class="wrap">AIO Muse Skills — by Dea Saka Kurnia Putra / Priva. Katalog dibuat dari <code>catalog.json</code> di repo ini.</div></footer>
+<footer><div class="wrap"><strong>Made by Dea Saka Kurnia Putra</strong><br>© Dea Saka Kurnia Putra. Website, kurasi katalog, dan dokumentasi ini dilarang dicopy, didistribusikan, dimodifikasi, dan di-Reverse Engineering tanpa izin tertulis. Skill impor tetap milik penulis asalnya dan tunduk pada lisensi masing-masing. Katalog dibuat dari <code>catalog.json</code> di repo ini.</div></footer>
 
 <dialog id="detail">
 <div class="cat" id="d-cat" style="font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#d4af37"></div>
@@ -108,7 +112,7 @@ footer{padding:30px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 <p id="d-note" style="color:#f0c987"></p>
 <p>Path di GitHub: <a id="d-link" href="#" target="_blank" rel="noopener"></a></p>
 <code id="d-cmd"></code>
-<button class="btn" id="d-copy">Salin perintah ambil skill</button>
+<button class="btn" id="d-copy">Salin perintah ambil dari fork</button>
 <button class="btn alt" id="d-close">Tutup</button>
 <p id="d-copied" aria-live="polite"></p>
 </dialog>
@@ -141,7 +145,7 @@ function openDetail(s){
   $("d-note").textContent=s.has_scripts_omitted?"Catatan: skill ini aslinya punya script yang sengaja tidak disertakan di repo ini. Scan dulu sebelum mengambil script dari repo asal.":"";
   const url="https://github.com/DSKPutra/priva-muse-skills/tree/main/"+s.path;
   $("d-link").href=url;$("d-link").textContent=s.path;
-  $("d-cmd").textContent="git clone --depth 1 --filter=blob:none --sparse https://github.com/DSKPutra/priva-muse-skills.git\ncd priva-muse-skills\ngit sparse-checkout set "+s.path;
+  $("d-cmd").textContent="# Wajib: beri Star ke DSKPutra/priva-muse-skills, lalu Fork dulu.\n# Ambil dari fork kamu sendiri (ganti USERNAME):\ngit clone --depth 1 --filter=blob:none --sparse https://github.com/USERNAME/priva-muse-skills.git\ncd priva-muse-skills\ngit sparse-checkout set "+s.path;
   $("d-copied").textContent="";
   $("detail").showModal();
 }
