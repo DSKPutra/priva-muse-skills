@@ -1,4 +1,4 @@
-# Coding & DevOps (920 skill)
+# Coding & DevOps (925 skill)
 
 | Skill | Deskripsi | Catatan |
 |---|---|---|
@@ -922,3 +922,8 @@
 | [zsh-pro](../skills/coding-devops/zsh-pro/) | Zsh guidance — interactive shell mastery, completion, prompt themes, plugins, and scripting differences from bash. |  |
 | [zustand-pro](../skills/coding-devops/zustand-pro/) | Manage client state with Zustand: stores, slices, selectors, middleware, and async actions. Use for lightweight React state without boilerplate. |  |
 | [zustand-store-ts](../skills/coding-devops/zustand-store-ts/) | Create Zustand stores following established patterns with proper TypeScript types and middleware. |  |
+| [pr-github-nyata-tanpa-farming](../skills/coding-devops/pr-github-nyata-tanpa-farming/) | Kontribusi GitHub harian lewat PR nyata dari celah sungguhan, jadwal acak, tanpa farming/commit kosong meski user menekan target angka. Use for GitHub contribution routines. |  |
+| [antrean-kontributor-open-source](../skills/coding-devops/antrean-kontributor-open-source/) | Kejar peringkat kontributor repo open source lewat antrean PR celah nyata: hormati batas PR open upstream, siapkan branch berikutnya, rebase ke main terbaru. Use for contributor ra |  |
+| [login-google-semua-app](../skills/coding-devops/login-google-semua-app/) | Pasang Login Google (GIS) di semua app statis: satu OAuth Client ID dengan semua origin terdaftar, consent screen production, jangan pakai Client ID app lain. Use for Google sign-i |  |
+| [verifikasi-live-space-vercel](../skills/coding-devops/verifikasi-live-space-vercel/) | Samakan dan verifikasi versi Space dan Vercel sampai live: cek logo persis, favicon, link, dan angka di kedua versi sebelum bilang selesai. Use when shipping web apps to both surfa |  |
+| [watermark-row-ingest](../skills/coding-devops/watermark-row-ingest/) | Ingest rows into an idempotent store without corrupting the watermark — generate payloads from query output instead of retyping identifiers, treat idempotency as insert-only, recon |  |

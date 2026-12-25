@@ -67,3 +67,24 @@ Catatan jujur: Star dan Fork adalah syarat penggunaan yang ditetapkan pemilik re
 © Dea Saka Kurnia Putra. Website, kurasi katalog, dan dokumentasi repo ini dilarang dicopy, didistribusikan, dimodifikasi, dan di-Reverse Engineering tanpa izin tertulis dari Dea Saka Kurnia Putra.
 
 Catatan lisensi: copyright di atas tidak mengklaim skill impor sebagai milik Dea Saka Kurnia Putra. Skill impor tetap milik penulis asalnya dan tunduk pada lisensi masing-masing; lihat atribusi dan `LICENSE` di folder skill terkait.
+
+## Skill baru dari pola perintah pemilik
+
+- `selesaikan-end-to-end`
+- `scan-skill-github-sebelum-install`
+- `gerbang-star-watch-fork`
+- `rombak-desain-premium`
+- `logo-favicon-minimalis`
+- `copyright-anti-copycat-app`
+- `pr-github-nyata-tanpa-farming`
+- `antrean-kontributor-open-source`
+- `paper-ieee-dua-kolom`
+- `statistik-chart-portofolio`
+- `sertifikasi-highlight-kredensial`
+- `login-google-semua-app`
+- `data-pribadi-tanpa-seed-publik`
+- `briefing-pagi-dan-roundup`
+- `verifikasi-live-space-vercel`
+- `suplemen-toko-resmi`
+- `cari-venue-konferensi-legit`
+- `cleanup-storage-dengan-approval`

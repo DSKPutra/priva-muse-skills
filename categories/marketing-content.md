@@ -1,4 +1,4 @@
-# Marketing & Content (189 skill)
+# Marketing & Content (190 skill)
 
 | Skill | Deskripsi | Catatan |
 |---|---|---|
@@ -191,3 +191,4 @@
 | [value-prop-statements](../skills/marketing-content/value-prop-statements/) | Generate value proposition statements for marketing, sales, and onboarding from existing value propositions. Use when writing marketing copy, creating sales messaging, or crafting onboarding messages. |  |
 | [webinar](../skills/marketing-content/webinar/) | 'webinar — Webinar & virtual-event marketing workflow. Plan a webinar |  |
 | [write-content](../skills/marketing-content/write-content/) | Use when writing a complete SEO article. Includes the full anti-AI-slop ruleset (banned vocabulary, banned phrases, banned structural patterns) and voice rules. The agent researches the SERP itself if needed — no keyword data exports required. |  |
+| [gsc-performance-report](../skills/marketing-content/gsc-performance-report/) | Turn a Google Search Console export into a prioritized fix plan — striking-distance queries, intent clusters with copy-paste regex, cannibalization, and CTR-vs-ranking diagnosis. U |  |

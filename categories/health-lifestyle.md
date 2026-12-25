@@ -1,4 +1,4 @@
-# Health & Lifestyle (37 skill)
+# Health & Lifestyle (38 skill)
 
 | Skill | Deskripsi | Catatan |
 |---|---|---|
@@ -39,3 +39,4 @@
 | [treatment-guideline-appraisal](../skills/health-lifestyle/treatment-guideline-appraisal/) | Critically appraising clinical practice guidelines — AGREE II, evidence grading, and detecting bias. |  |
 | [treatment-plans](../skills/health-lifestyle/treatment-plans/) | Generate concise (3-4 page), focused medical treatment plans in LaTeX/PDF format for all clinical specialties. Supports general medical treatment, rehabilitation therapy, mental health care, chronic disease management, perioperative care, and pain management. Includes SMART goal  | script tidak disertakan |
 | [variant-annotation](../skills/health-lifestyle/variant-annotation/) | Annotating genetic variants — consequence prediction, population frequency, and clinical interpretation. |  |
+| [suplemen-toko-resmi](../skills/health-lifestyle/suplemen-toko-resmi/) | Belanja suplemen hanya dari official store/marketplace mall, stok beberapa bulan sekaligus, bukti komposisi bukan review influencer. Use for supplement shopping. |  |

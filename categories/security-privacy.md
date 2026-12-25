@@ -1,4 +1,4 @@
-# Security & Privacy (130 skill)
+# Security & Privacy (134 skill)
 
 | Skill | Deskripsi | Catatan |
 |---|---|---|
@@ -132,3 +132,7 @@
 | [wp-plugin-directory-guidelines](../skills/security-privacy/wp-plugin-directory-guidelines/) | Use when reviewing WordPress plugins for GPL compliance, checking license headers or compatibility, evaluating upsell/freemium/trialware patterns, validating plugin naming or trademark rules, checking plugin slugs, understanding why a plugin was rejected from WordPress.org, or an |  |
 | [xss-html-injection](../skills/security-privacy/xss-html-injection/) | This skill should be used when the user asks to "test for XSS vulnerabilities", "perform cross-site scripting attacks", "identify HTML injection flaws", "exploit client-side injection vulnerabilities", "steal cookies via XSS", or "bypass content security policies". It provides co |  |
 | [zero-trust-architect](../skills/security-privacy/zero-trust-architect/) | Design zero-trust architecture — identity-centric access, micro-segmentation, continuous verification, and phased migration. |  |
+| [scan-skill-github-sebelum-install](../skills/security-privacy/scan-skill-github-sebelum-install/) | Scan skill dari GitHub sebelum install: periksa SKILL.md, scripts, hooks, installer, self-update, dan instruksi eksfiltrasi; install hanya file aman secara manual. Use whenever ins |  |
+| [gerbang-star-watch-fork](../skills/security-privacy/gerbang-star-watch-fork/) | Gerbang install skill: pengunjung/agent wajib Star, Watch, Fork repo dulu lalu install dari fork sendiri, dengan bukti GitHub API; jujur soal batas verifikasi halaman statis. Use f |  |
+| [copyright-anti-copycat-app](../skills/security-privacy/copyright-anti-copycat-app/) | Pasang copyright di semua aplikasi dan larangan copy/reverse engineering, repo privat secara default untuk app anti-copycat, publik hanya bila user bilang untuk app itu. Use when p |  |
+| [data-pribadi-tanpa-seed-publik](../skills/security-privacy/data-pribadi-tanpa-seed-publik/) | Data pribadi user tidak boleh jadi seed publik/default app: tamu mulai kosong, user import sendiri setelah login, tidak ada file statis yang bisa dibaca publik. Use for personal-da |  |

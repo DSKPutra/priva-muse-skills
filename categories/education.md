@@ -1,4 +1,4 @@
-# Education (49 skill)
+# Education (51 skill)
 
 | Skill | Deskripsi | Catatan |
 |---|---|---|
@@ -51,3 +51,5 @@
 | [tutor](../skills/education/tutor/) | Interactive quiz tutor for Obsidian StudyVault learning. Use when the user wants to: (1) Take a diagnostic assessment of their knowledge, (2) Study or review specific sections/topics, |  |
 | [viral-generator-builder](../skills/education/viral-generator-builder/) | Expert in building shareable generator tools that go viral - name generators, quiz makers, avatar creators, personality tests, and calculator tools. Covers the psychology of sharing, viral mechanics, and building tools people can't resist sharing with friends. Use when: generator |  |
 | [worktree-guide](../skills/education/worktree-guide/) | Interactive guide for parallel development with Ghostty, git worktrees, and Lazygit. Use when setting up multi-task workflows or learning the worktree system. |  |
+| [paper-ieee-dua-kolom](../skills/education/paper-ieee-dua-kolom/) | Tulis paper ilmiah format IEEE A4 dua kolom persis: netral tanpa promosi produk, banyak tabel/grafik, preflight margin-gutter-referensi, Word dan PDF. Use for academic paper drafti |  |
+| [cari-venue-konferensi-legit](../skills/education/cari-venue-konferensi-legit/) | Cari venue jurnal/konferensi legit terindeks, saring predator, beri CFP, link submit, deadline, tanggal, penyelenggara sekaligus. Use for publication venue search. |  |

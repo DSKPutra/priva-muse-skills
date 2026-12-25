@@ -1,4 +1,4 @@
-# Productivity & Office (228 skill)
+# Productivity & Office (234 skill)
 
 | Skill | Deskripsi | Catatan |
 |---|---|---|
@@ -230,3 +230,9 @@
 | [yeet](../skills/productivity-office/yeet/) | Ship fast with throwaway automation: quick scripts and one-off automations built in minutes, used, then discarded. Use when a small annoying task needs doing now, not a system designed. |  |
 | [zoom-mcp](../skills/productivity-office/zoom-mcp/) | Guidance for the bundled Zoom connector connectors. Use after routing to an connector workflow when planning or troubleshooting tool-based access to meetings, recordings, meeting assets, or transcripts. Route Zoom Docs requests to the dedicated Docs connector and Whiteboard-speci |  |
 | [zoom-productivity](../skills/productivity-office/zoom-productivity/) | Run Zoom like a pro: settings, hosting controls, breakout rooms, recordings, and meeting facilitation. Use when hosting important meetings, webinars, or living on video calls daily. |  |
+| [selesaikan-end-to-end](../skills/productivity-office/selesaikan-end-to-end/) | Selesaikan tugas end-to-end saat user bilang gas, kelarin, rombak, atau selesaikan: kerjakan semua versi, verifikasi live, berhenti hanya di verifikasi yang hanya bisa dilakukan us |  |
+| [sertifikasi-highlight-kredensial](../skills/productivity-office/sertifikasi-highlight-kredensial/) | Highlight sertifikasi paling atas dengan kotak warna kontras elegan yang bisa diklik ke link kredensial asli, atau website penyedia bila kredensial tidak ditemukan. Use for certifi |  |
+| [briefing-pagi-dan-roundup](../skills/productivity-office/briefing-pagi-dan-roundup/) | Briefing pagi jam 8, roundup malam, dan weekly review yang memeriksa email/kalender langsung, hanya hal yang perlu perhatian. Use for daily briefings and reviews. |  |
+| [cleanup-storage-dengan-approval](../skills/productivity-office/cleanup-storage-dengan-approval/) | Bersihkan storage penuh tanpa langganan: audit dulu, hapus hanya daftar yang disetujui user, jangan konversi permanen berdasarkan estimasi. Use for storage cleanup. |  |
+| [referral-code-batch-intake](../skills/productivity-office/referral-code-batch-intake/) | Safely intake a batch of community referral/invite codes — parse, dedupe against the live board and held drafts, one code per contributor, never publish sender emails, verify limit |  |
+| [scheduled-approval-gate](../skills/productivity-office/scheduled-approval-gate/) | Handle scheduled publishing that parks on per-post approval — detect approval-gated slots, report pending approval instead of silent failure, and refire only after checking the fir |  |

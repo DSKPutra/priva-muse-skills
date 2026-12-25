@@ -1,4 +1,4 @@
-# Business & Finance (199 skill)
+# Business & Finance (200 skill)
 
 | Skill | Deskripsi | Catatan |
 |---|---|---|
@@ -201,3 +201,4 @@
 | [weekly-ops-report](../skills/business-finance/weekly-ops-report/) | Turn raw operational data into a weekly management report that answers exactly three questions - what changed, where is it concentrated, what needs a decision. Use when the user mentions weekly report, haftalık rapor, yönetim raporu, ops review, KPI summary, or asks to summarize  |  |
 | [window-manager](../skills/business-finance/window-manager/) | Master window management: tiling, layouts, virtual desktops, and hotkey-driven window control. Use when window juggling eats time or screen space goes to waste. |  |
 | [wp-wpcli-and-ops](../skills/business-finance/wp-wpcli-and-ops/) | Use when working with WP-CLI (wp) for WordPress operations: safe search-replace, db export/import, plugin/theme/user/content management, cron, cache flushing, multisite, and scripting/automation with wp-cli.yml. | script tidak disertakan |
+| [reusable-checkout-setup](../skills/business-finance/reusable-checkout-setup/) | Set up hosted checkout that many buyers can reuse — match the provider product to the buying shape, verify single-customer limits in docs before instructing, keep buttons hidden un |  |

@@ -1,4 +1,4 @@
-# Data & Research (322 skill)
+# Data & Research (323 skill)
 
 | Skill | Deskripsi | Catatan |
 |---|---|---|
@@ -324,3 +324,4 @@
 | [write-spec](../skills/data-research/write-spec/) | Write a feature spec or PRD from a problem statement or feature idea. Use when turning a vague idea or user request into a structured document, scoping a feature with goals and non-goals, defining success metrics and acceptance criteria, or breaking a big ask into a phased spec. |  |
 | [x-twitter-scraper](../skills/data-research/x-twitter-scraper/) | Use Xquik to fetch X (Twitter) data or act through a connected account. It covers search, profiles, followers, replies, threads, timelines, media downloads, bulk exports, trends, monitors, signed webhooks, draws, posts, likes, follows, DMs, and AI analysis of posts (sentiment, br |  |
 | [zinc-database](../skills/data-research/zinc-database/) | Access ZINC (230M+ purchasable compounds). Search by ZINC ID/SMILES, similarity searches, 3D-ready structures for docking, analog discovery, for virtual screening and drug discovery. |  |
+| [statistik-chart-portofolio](../skills/data-research/statistik-chart-portofolio/) | Perbanyak statistik portofolio dengan chart bar/pie/diagram paling cocok per data, hanya angka nyata, jangan bandingkan hal yang membuat capaian terlihat kecil. Use for portfolio s |  |

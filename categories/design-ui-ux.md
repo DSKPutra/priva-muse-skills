@@ -1,4 +1,4 @@
-# Design, UI & UX (409 skill)
+# Design, UI & UX (411 skill)
 
 | Skill | Deskripsi | Catatan |
 |---|---|---|
@@ -411,3 +411,5 @@
 | [wpds](../skills/design-ui-ux/wpds/) | Use when building UIs leveraging the WordPress Design System (WPDS) and its components, tokens, patterns, etc. |  |
 | [xr-interface-architect](../skills/design-ui-ux/xr-interface-architect/) | Spatial interaction designer and interface strategist for immersive AR/VR/XR environments |  |
 | [zapier-make-patterns](../skills/design-ui-ux/zapier-make-patterns/) | Design reliable automations on Zapier and Make: trigger/action patterns, error handling, filters, and scaling. Use when building no-code integrations or choosing between the two platforms. |  |
+| [rombak-desain-premium](../skills/design-ui-ux/rombak-desain-premium/) | Rombak desain jadi premium futuristik minimalis mewah, tidak kelihatan AI/template: warna kontras beridentitas, copy manusia praktisi, samakan UI web dengan versi terbaik. Use when |  |
+| [logo-favicon-minimalis](../skills/design-ui-ux/logo-favicon-minimalis/) | Buat logo dan favicon futuristik minimalis clean warna sedikit, satu objek tidak ramai; logo terpilih adalah aset persis, jangan digambar ulang, latar transparan. Use for logo/favi |  |
