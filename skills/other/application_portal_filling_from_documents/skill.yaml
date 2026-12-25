@@ -1,0 +1,24 @@
+name: application_portal_filling_from_documents
+title: Application Portal Filling From Documents
+description: Fill an application or registration portal from a supplied document bundle by reconciling the portal state with the bundle, inventorying required fields and uploads before filling, and saving verified drafts section by section.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-79fc3f04-8b03-7747-5774-aa94242fe488
+  - message:d874c09f-b197-4732-9189-e183e3b5df5f
+  - message:assistant-msg-68e602b2-8ead-c108-f8d1-3fb487ef45e8
+  - message:7a2e8757-cd17-5a24-b4a1-620b13f33f1e
+  - message:assistant-msg-7a2e8757-cd17-5a24-b4a1-620b13f33f1e
+  - message:69098215-781f-4893-8f85-030aab8912f4
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, every application portal filling task from a document bundle reconciles each portal step against the bundle before reporting status, presents one grouped missing list of required values, links and file mapping before filling sections that cannot save, grants the browser task every mapped upload file, and reports saved, blocked and missing sections without describing blocked sections as underway.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-20 a university RPL admission portal was checked after sign in and reported to the user as biodata incomplete and administrative documents unverifiable (message:assistant-msg-79fc3f04-8b03-7747-5774-aa94242fe488), even though the same browser work showed checkmarks on both steps, and both steps later proved complete with all required files already uploaded. The user then supplied a 67 file portfolio zip and asked for the portal to be filled from it (message:d874c09f-b197-4732-9189-e183e3b5df5f). The bundle was mapped well, but the reply said filling was underway across education, work experience and course selection and told the user to prepare scans missing from the zip (message:assistant-msg-68e602b2-8ead-c108-f8d1-3fb487ef45e8), before the forms had been walked for required fields. The browser then blocked on required values the bundle did not carry, such as a grade average and two shared drive links, on exact job start dates and locations, on ambiguous evidence mapping, and on per institution experience files that had not been granted to the browser task at all (message:7a2e8757-cd17-5a24-b4a1-620b13f33f1e). Those questions reached the user as one long list after the fact (message:assistant-msg-7a2e8757-cd17-5a24-b4a1-620b13f33f1e) and he paused the work (message:69098215-781f-4893-8f85-030aab8912f4). Skill search found only PDF form fillers and portfolio presentation skills, nothing for filling a live application portal from a document bundle. This skill reorders the work so portal state is reconciled first, required fields and uploads are inventoried and granted before filling, and blocked sections are never reported as underway.'
+  review_after: 2027-01-20T18:43:00.000000+00:00
+  reviewed_at: 2026-12-20T18:43:00.000000+00:00
+  run_id: sirun_skill_improvement_2026_12_21
