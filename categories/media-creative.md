@@ -1,4 +1,4 @@
-# Media & Creative (197 skill)
+# Media & Creative (203 skill)
 
 | Skill | Deskripsi | Catatan |
 |---|---|---|
@@ -199,3 +199,9 @@
 | [youtube-upload](../skills/media-creative/youtube-upload/) | 使用 social-auto-upload 的 `sau youtube` 登录 YouTube 并上传、安排定时或设置视频可见范围。Use when 用户要向 YouTube 发布或定时发布视频，或检查 Google/YouTube 登录状态。 |  |
 | [yuwen-publish-precheck](../skills/media-creative/yuwen-publish-precheck/) | 国内自媒体发布前风险自审与保意修复：审口播稿、文章、图文笔记、字幕、封面文字能不能发抖音/小红书/微信视频号，给出具体位置、依据和可直接替换的改稿；被限流/删除/处罚后帮你复盘归因；你的行业敏感词、误报白名单和踩坑案例会沉淀成个人规则库，越用越准。Use when 用户说"能不能发""审一下稿子""查违禁词/敏感词""会不会限流/被限流了""帮我改成能发的版本""发布前检查""被平台处罚/删除了""帮我盯着这个词""导入违禁词表"。Not for 海外平台(X/YouTube)内容审核、起号涨粉策略、写稿创作本身。 |  |
 | [news-batch-publish](../skills/media-creative/news-batch-publish/) | Publish a daily news batch cleanly — chronological timeline ordering you re-sort yourself, entry schema checks, site-wide fact sweeps, build exit-code honesty, and pushed-vs-live v |  |
+| [wan2-2-video-generation](../skills/media-creative/wan2-2-video-generation/) | Plan and prompt high-quality AI video with Wan2.2 open weights in a Higgsfield-style camera-and-motion workflow: text-to-video, image-to-video, shot lists, camera moves, negative prompts, and quality checks. Guidance only; never downloads weights, runs a model, or uses an API key without explicit approval. |  |
+| [wan-2-2-ti2v-lowram](../skills/media-creative/wan-2-2-ti2v-lowram/) | Run Wan 2.2 TI2V-5B image-to-video / text-to-video on Mac Studio (Apple Silicon) with limited RAM. Covers GGUF+ComfyUI and MLX-native paths, quantization choices per RAM tier, download + run steps. | SKILL.md saja, tanpa script/model |
+| [kokoro-tts](../skills/media-creative/kokoro-tts/) | Kokoro TTS — free local text-to-speech (82M, Apache-2.0) as an ElevenLabs alternative for video narration, including Wan2.2 voiceover. English and other preset voices, no voice cloning, no Indonesian voice. |  |
+| [piper-tts](../skills/media-creative/piper-tts/) | Piper TTS — free offline text-to-speech with an Indonesian voice (id_ID-news_tts-medium) for Wan2.2 narration and ElevenLabs-free voiceover. Fast on CPU, no voice cloning; check each voice license. |  |
+| [xtts-voice-cloning](../skills/media-creative/xtts-voice-cloning/) | XTTS-v2 voice cloning — free local ElevenLabs alternative cloning a voice from a short clip in 17 languages for Wan2.2 dubbing. Non-commercial weights, consent required, no Indonesian. |  |
+| [f5-tts](../skills/media-creative/f5-tts/) | F5-TTS voice cloning — free local ElevenLabs alternative, zero-shot cloning from a short reference clip plus transcript for Wan2.2 narration. Code MIT, weights CC-BY-NC, English/Chinese. |  |

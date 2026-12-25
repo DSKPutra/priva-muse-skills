@@ -2,7 +2,7 @@
 
 Website katalog statis ada di `index.html` (siap Vercel & GitHub Pages, tanpa build step), membaca `catalog.json`.
 
-Kumpulan **3,399 skill Muse** yang terpasang di Muse milik DSKPutra, disusun per kategori supaya mudah dicari dan diambil satu per satu.
+Kumpulan **3.430 skill Muse** yang terpasang di Muse milik DSKPutra, disusun per kategori supaya mudah dicari dan diambil satu per satu.
 
 <sub>Kurasi/mirror untuk kemudahan akses. Sumber mayoritas: [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) — originals MIT, imports lisensi masing-masing per skill; cek `LICENSE`/`NOTICE` di folder skill sebelum memakai ulang.</sub>
 
