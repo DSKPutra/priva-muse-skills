@@ -1,0 +1,31 @@
+name: github_pr_triage_and_merge
+title: GitHub Pull Requests and Upstream Contribution
+description: Triage, merge and create GitHub pull requests and build upstream contributor standing with real fixes, respecting open pull request limits and maintainer approval, using the browser for writes only after login is confirmed.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-6bf7aca8-040a-40f8-9fe1-8c37feed3a9a
+  - message:assistant-msg-7bde35d5-b6ae-d244-ec8d-4ef3ba7dbb0f
+  - message:assistant-msg-442c5fe3-b931-93cc-1d3c-c68632f27109
+  - message:assistant-msg-7cc65bad-cfcb-4b9d-b178-7a511d3d3257
+  - runtime-child:443bc48c-9fa3-51d2-a10c-98d82d4d5d1b
+  - 97824835-2690-4ccb-ab1c-fa44c52fa078
+  - message:2a83b540-b6cc-4e32-b337-6dd4217d64ac
+  - message:00ca8993-6b65-4027-b726-2eed9cdea631
+  - message:66e51a82-0752-4408-bd8c-bdfb661ab0bd
+  - message:d270c3a7-7b2a-4a7b-9017-bf28966bf0cc
+  - message:1aab2bf9-2154-4761-b516-ea2d56c2c689
+  - message:9f3407a9-ca82-429e-9d8c-78e51a23bfae
+  - message:aa9bd751-0b0e-423f-8067-9b2587209c93
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, GitHub pull request work either completes its ready merges or pauses cleanly for sign in, and upstream contribution work opens real fixes against the named upstream repository within its open pull request limit, reports open, merged and awaiting maintainer states with links, explains commit, pull request, maintainer and review bot roles plainly, and never floods or farms pull requests to hit a daily count.
+    window_days: 30
+  needs_review: false
+  rationale: 'Pull request work failed in two ways. Merges were promised before browser login was confirmed and then stalled, and later upstream contribution work confused a fork with the original repository, treated open pull requests as contributor standing, pressed daily counts against an upstream open pull request limit, and left commit, maintainer and review bot roles unexplained. This skill triages with connector reads, verifies login before promising merges, targets the named upstream, queues real fixes within maintainer capacity, and reports open and merged states separately.'
+  review_after: 2027-01-24T00:00:00+00:00
+  reviewed_at: 2026-12-25T00:00:00+00:00
+  run_id: sirun_skill_improvement_2026_12_25

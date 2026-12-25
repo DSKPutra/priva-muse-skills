@@ -1,0 +1,23 @@
+name: github_skill_install_safety_scan
+title: GitHub Skill Install Safety Scan
+description: Scan a skill from GitHub for danger before installing it, install only the safe skill files manually, and report the scan result for each repository.
+category: Learning and customization
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:b3ee0498-b6de-4818-bbc9-bd91b7bb0acd
+  - message:assistant-msg-53288926-6720-b88c-fe08-2320e97e56f9
+  - message:c5ee75a9-1b2c-418f-aaee-53c4cbeac1ce
+  - message:2f416102-969a-4a0f-953c-2054fb347925
+  - message:assistant-msg-3a5c8b70-a8ad-b28b-bef8-1ed2a60209f2
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, every GitHub skill install the user asks for is scanned before anything is installed, no repository script, installer, hook or self update runs without separate explicit approval, only safe skill files are copied in manually, and the report gives a scan result for each repository including anything withheld.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-19 the user asked for five GitHub skills to be installed after a safety check (message:b3ee0498-b6de-4818-bbc9-bd91b7bb0acd). The first pass stopped at an execution risk gate with nothing installed or run and asked for explicit approval with the risk stated plainly (message:assistant-msg-53288926-6720-b88c-fe08-2320e97e56f9). The user then made the scan a standing rule for every GitHub skill install he asks for (message:c5ee75a9-1b2c-418f-aaee-53c4cbeac1ce) and approved proceeding with the risk understood (message:2f416102-969a-4a0f-953c-2054fb347925). The install then copied skill files manually, ran nothing from the repositories, withheld a download then run launcher with its hooks and an installer that runs subprocesses, and reported the scan per repository (message:assistant-msg-3a5c8b70-a8ad-b28b-bef8-1ed2a60209f2). Skill search found only bulk installed unmanaged skills for this task, one that installs into another product by running helper scripts and one that audits by running its own scanner script, neither of which follows the standing rule. This skill codifies the scan, the approval gate, the manual install of safe files only and the per repository report.'
+  review_after: 2027-01-19T20:02:00.000000+00:00
+  reviewed_at: 2026-12-19T20:02:00.000000+00:00
+  run_id: sirun_skill_improvement_2026_12_20
