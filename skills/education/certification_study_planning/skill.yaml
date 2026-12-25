@@ -1,0 +1,22 @@
+name: certification_study_planning
+title: Certification Study Planning
+description: Build a certification study plan from the official exam blueprint and domain weights before using third party material, for use when preparing for a named certification exam.
+category: Learning and customization
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:53283f37-7398-492b-a62e-d70402b6ca1a
+  - message:assistant-msg-01a26a23-abe4-7c3f-a073-5e22ac93bd7f
+  - message:assistant-msg-3ca48603-25b7-184b-fc62-a10155ebc011
+  - goal:goal_9d0b53e87203
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, every certification study plan or plan revision delivered states the official domain weights it was checked against before allocating sessions, covers every domain with dedicated sessions roughly in proportion to weight, and needs no later correction for uncovered exam weight.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-12 the user chose the bulk installed ai-security skill for SecAI+ preparation (message:53283f37-7398-492b-a62e-d70402b6ca1a) and an 8 session study plan was delivered from it with official syllabus verification still outstanding (message:assistant-msg-01a26a23-abe4-7c3f-a073-5e22ac93bd7f). The next morning the agent had to self correct against the official CompTIA SecAI+ (CY0-001) weights of 17, 40, 24 and 19 percent, because the 8 sessions sat almost entirely in one domain and left about 60 percent of exam weight without dedicated sessions (message:assistant-msg-3ca48603-25b7-184b-fc62-a10155ebc011). Skill search found no existing skill for building a certification plan from official domain weights. This skill reorders the work so the official blueprint is verified first, third party material is mapped onto it as a supplement, and sessions are allocated by weight, which would have prevented the delivered plan and its correction. Other signals were rejected: repeated handoff suppression is cadence policy, the 28 tool failures are scattered across exec, edit, login and bot challenge with no shared mechanism, cron runs succeeded, and the one learned skill github_pr_triage_and_merge is still inside its measurement window until 2026-12-30.'
+  review_after: 2027-01-12T06:37:42.805342+00:00
+  reviewed_at: 2026-12-13T06:37:42.805342+00:00
+  run_id: sirun_a847379370e84dc598745bed551a1465
