@@ -1,0 +1,25 @@
+name: cloud_storage_quota_cleanup
+title: Cloud Storage Quota Cleanup
+description: Plan a cloud storage cleanup that actually reaches the quota by auditing each bucket, testing whether compression or staged deletions can close the gap, and back-planning any export before its deadline.
+category: Personal planning
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:fa58e9fd-399e-4efb-b7b5-661262438988
+  - message:assistant-msg-01a27454-7eb5-75a0-bbed-271520d479d7
+  - message:assistant-msg-a791786f-57f3-e6e4-7fe1-514e731d1ceb
+  - message:08c67633-9e92-48b8-8698-7a2fc398cd93
+  - message:5252e09e-a4ea-4569-a340-48fe3096ed55
+  - message:assistant-msg-1b4e7c60-2d16-921e-32a9-0ee00c9245b3
+  - message:assistant-msg-7b6a424d-ff19-d351-5520-22883ada912e
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, every cloud storage cleanup plan states the must free amount and each bucket ceiling before recommending compression or staged deletions, names the saving a compression estimate must beat to suffice alone, recomputes ceilings, the cut needed from other buckets and the export size whenever a fresh audit changes the figures before presenting a choice, and gives an export start date when data has to leave the account.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-14 the user chose cleanup over subscribing (message:fa58e9fd-399e-4efb-b7b5-661262438988) and the first reply put photo compression first as the least painful step before testing it against the gap, even though the same audit showed about 415 GB used against a 15 GB allowance with only about 77 GB in Drive (message:assistant-msg-01a27454-7eb5-75a0-bbed-271520d479d7). The threshold maths arrived a day later, after a small approved Drive deletion, showing about 397.9 GB still to free and about 95.6 percent of the Photos and Gmail bucket needing to go, so compression alone was almost certainly insufficient and export needed to start around 20 to 22 December (message:assistant-msg-a791786f-57f3-e6e4-7fe1-514e731d1ceb). The user then chose to check the compression estimate that night (message:08c67633-9e92-48b8-8698-7a2fc398cd93). Skill search found only a generic bulk installed cloud storage skill with no quota arithmetic, and no connector doc covers the shared account quota. This skill reorders the work so bucket ceilings and the compression threshold come before any recommended step. Other signals were rejected: the two failed tool calls were one bot challenge loop on a university portal, which the browser guidance already covers and a skill cannot fix, and the vitamin dose recheck was answered well in one turn with no repeatable failure. On 2026-12-20 the user chose to check the compression estimate first (message:5252e09e-a4ea-4569-a340-48fe3096ed55). The check was handled safely, with sign in completed by the user through browser takeover and no conversion started, and it found the provider shows no recovered space estimate before the irreversible step. But the fresh audit had moved the figures to 384.39 GB used with 369.39 GB to free, and the reply presenting the export or student plan choice (message:assistant-msg-1b4e7c60-2d16-921e-32a9-0ee00c9245b3) did not recompute the ceilings from those figures. A correction about ninety minutes later (message:assistant-msg-7b6a424d-ff19-d351-5520-22883ada912e) had to add that the must free amount exceeds the whole dominant bucket, that about 55 GB must also come from the other buckets, and that external export space is about 370 GB rather than the earlier 340 GB. The skill now requires recomputing the whole plan on fresh figures before any choice, sizes the export from the must free amount split across buckets, and treats a missing provider estimate as unknown rather than read.'
+  review_after: '2027-01-20T18:43:00.000000+00:00'
+  reviewed_at: '2026-12-20T18:43:00.000000+00:00'
+  run_id: sirun_skill_improvement_2026_12_21
