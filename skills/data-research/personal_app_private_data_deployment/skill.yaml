@@ -1,0 +1,35 @@
+name: personal_app_private_data_deployment
+title: Personal App Private Data Deployment
+description: Build and deploy a personal app across surfaces such as a Muse Space and a standalone PWA without shipping the user's records in public assets, verifying the live production version matches the source, keeping surfaces in parity and the first load light.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:ac82bfba-d9b8-48e0-bf02-cbc541da8f74
+  - message:dba72849-3885-4869-ad95-4aed90d6325f
+  - message:assistant-msg-01a2876e-bb52-7776-8503-1bdf74f00638
+  - message:2a65438e-3c31-4595-a401-61dd63f0a531
+  - message:assistant-msg-017cf6d0-5640-ce11-1882-46d426e27710
+  - message:31702a2b-c4b6-4434-b4d9-c0dafd0578f2
+  - message:424a82a5-20f6-49c2-ab3b-b6421e12e56c
+  - message:7989faf2-aba7-4fdd-955a-07ae64eb0173
+  - message:c87091f7-b5ad-4c7f-8bd8-c89a1619a348
+  - message:2b9535bf-b962-4ce6-9ecf-05ba4075206c
+  - message:91634705-623a-424c-bb3b-aed252d332cf
+  - message:d3ef66e0-22fe-4a97-9b2e-8846dde327bc
+  - message:ea5b63b0-bba4-4d37-bf9d-ee41756b2aa8
+  - message:c893c5f4-410d-4ab0-a744-3cc6d6023770
+  - message:72466dfe-18bf-48bf-a248-e2b0b39e72b9
+  - message:db36cce5-c141-4ea0-bb23-52479dd90edb
+  - message:a95c67cf-74c3-4402-932f-f3092ff592c5
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, every personal app build or deployment states where each surface keeps its data and whether surfaces sync before delivery, ships no personal records in public static assets or seed files, verifies guest and other account views start empty while the owner account holds its data, checks core views and existing content on every surface after feature adds and redesigns, verifies on the fresh production address that the live version matches the source or Muse version before calling it live or synced, and keeps the first load light by rendering only the selected category or slice of large catalogues instead of the whole dataset and dashboard up front.
+    window_days: 30
+  needs_review: false
+  rationale: 'Personal app work failed in three ways: records were seeded into a public package where anyone could read them, a deployment was called live while production still showed an older or unfinished version that did not match the Muse surface and a redesign scrambled existing content, and a large catalogue app lagged because the whole dataset and dashboard loaded up front instead of the chosen category. This skill maps surfaces and data first, keeps records out of public assets, verifies access as a stranger and parity on the fresh production address, preserves core views and content, and budgets the first load.'
+  review_after: '2027-01-23T18:52:00.000000+00:00'
+  reviewed_at: '2026-12-23T18:52:00.000000+00:00'
+  run_id: sirun_skill_improvement_2026_12_24
