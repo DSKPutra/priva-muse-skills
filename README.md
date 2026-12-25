@@ -4,7 +4,7 @@ Website katalog statis ada di `index.html` (siap Vercel & GitHub Pages, tanpa bu
 
 Kumpulan **3,399 skill Muse** yang terpasang di Muse milik DSKPutra, disusun per kategori supaya mudah dicari dan diambil satu per satu.
 
-> Ini kurasi/mirror untuk kemudahan akses, **bukan klaim bahwa semua skill adalah karya DSKPutra**. Mayoritas berasal dari [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills): skill original upstream berlisensi MIT, sedangkan skill impor mempertahankan lisensi masing-masing. Sebagian lain dipasang terpisah dari repo masing-masing. Selalu cek file `LICENSE`/`NOTICE` dan atribusi di dalam folder skill sebelum memakai ulang atau mendistribusikan.
+<sub>Kurasi/mirror untuk kemudahan akses. Sumber mayoritas: [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) — originals MIT, imports lisensi masing-masing per skill; cek `LICENSE`/`NOTICE` di folder skill sebelum memakai ulang.</sub>
 
 ## Kategori
 
@@ -58,11 +58,7 @@ Catatan jujur: Star dan Fork adalah syarat penggunaan yang ditetapkan pemilik re
 - Jangan jalankan installer/self-update dari skill mana pun tanpa memeriksa isinya.
 - Jangan masukkan API key/password ke dalam file skill.
 
-## Atribusi & lisensi
-
-- Sumber mayoritas: [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) — originals MIT, imports lisensi masing-masing per skill.
-- Skill lain yang dipasang terpisah tetap milik penulis/repo asalnya; lihat atribusi dan `LICENSE` di folder skill terkait.
-- Jika kamu penulis salah satu skill dan ingin atribusi diperbaiki atau skill dihapus dari mirror ini, buka issue di repo ini.
+<sub>Atribusi & lisensi — Sumber mayoritas: [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) — originals MIT, imports lisensi masing-masing per skill. Skill lain tetap milik penulis/repo asalnya; lihat `LICENSE` di folder skill. Penulis yang ingin atribusi diperbaiki/dihapus, buka issue di repo ini.</sub>
 
 ## Copyright
 
