@@ -1,0 +1,43 @@
+name: brand_name_logo_concept_selection
+title: Brand Name and Logo Concept Selection
+description: Choose a brand name, check username and domain availability with graded evidence, explore truly distinct clean logo concepts, then lock the chosen logo as an exact transparent asset and apply it to every slide, mockup, homepage and favicon in the brand identity guideline and beyond.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-01a29eae-eeca-7b0d-bd16-92f4d03bba57
+  - message:c3062e33-408c-41bc-89e2-2b223e518040
+  - message:a422d2a4-cc76-4950-8371-24cf8543ddaf
+  - message:83f96c3a-56b7-4462-85ae-d9bdcfbcdab3
+  - message:assistant-msg-01a29ec2-8526-7b79-ab35-1f55a3c14d81
+  - message:50e43347-2669-4c25-93ba-304933a40287
+  - message:954c075b-ed6b-4859-bc36-9995bbd0efc9
+  - message:assistant-msg-01a29ec8-a139-7530-9c6c-7d7b-91c3-cd83c60ac84d
+  - message:422724cb-2eca-4884-99d5-0f1e04446642
+  - message:d78a26fd-f3a4-4665-9d88-9eea9e3447b8
+  - message:b4a286e3-3bc1-4e99-96d2-27ab4e0f2a73
+  - message:2df38d49-5645-4839-9eef-7f5218006007
+  - message:5e86b160-a904-4e92-8856-742808646976
+  - message:380fe2bc-9e44-45f1-8651-9d175da669e0
+  - message:2e8d5c47-28bc-4602-9897-82ff45be626a
+  - message:3b69b314-3150-44b3-a1e9-788b1a74a7e6
+  - message:91b370da-d417-4366-b57b-a7b2b7d0fa3e
+  - message:fb86219d-de7c-4122-b223-6949361cbe3d
+  - message:0e03c633-7cea-4e9f-913d-4fad2f874408
+  - message:7830ed2f-19c4-4a22-80bf-7dbbc6fcbeb8
+  - message:b3805b59-c940-4aac-a7c8-223112bfac11
+  - message:56ccd793-b878-494e-bf4c-1b68db587fec
+  - message:dbb65b02-b6c5-427e-ad9f-556169c9021c
+  - message:af6545fe-0dfc-4ad0-8233-20a7fc8f440c
+  - message:155ceed8-60fc-4465-b098-efa65d95984a
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, every brand naming, logo recommendation or brand identity guideline task settles the name and a checked fallback handle before logo work, grades username, domain and other scarce identifier availability without calling an indication verified or a prime pattern likely free, presents logo options that are distinct concepts within the agreed palette and object budget after inspecting the generated images, builds the guideline only after a logo is chosen in the format asked for, and then applies the chosen logo as the exact locked file with verified transparency to every inventoried instance, checked visually on each surface, with no redrawn mark, white background box, missed mockup or favicon, or default font fallback reaching the user.
+    window_days: 30
+  needs_review: false
+  rationale: Branding work needed correction at every stage when name, logo and guideline ran together, generated options collapsed into variations, availability was overstated, and after a winner was chosen the mark was redrawn, kept a white background, missed instances including a mockup slide and favicon, and fell back to a default font. A ranked list of pretty bank account patterns also proved entirely unavailable. This skill sequences name, handle, distinct concepts and guideline, grades availability including scarce identifiers that cannot be queried, and locks the chosen logo as an exact asset applied and checked everywhere.
+  review_after: '2027-01-23T18:52:00.000000+00:00'
+  reviewed_at: '2026-12-23T18:52:00.000000+00:00'
+  run_id: sirun_skill_improvement_2026_12_24
