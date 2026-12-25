@@ -1,4 +1,4 @@
-# Productivity & Office (234 skill)
+# Productivity & Office (235 skill)
 
 | Skill | Deskripsi | Catatan |
 |---|---|---|
@@ -84,6 +84,8 @@
 | [hybrid-search](../skills/productivity-office/hybrid-search/) | Combine dense and sparse retrieval — BM25 + vectors, fusion algorithms, weighting, and tuning. Use when neither keyword nor semantic search alone is good enough. |  |
 | [images-search](../skills/productivity-office/images-search/) | USE FOR image search. Returns images with title, source URL, thumbnail. Supports SafeSearch filter. Up to 200 results. |  |
 | [incremental-implementation](../skills/productivity-office/incremental-implementation/) | Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more than one file, or when picking up the next task from a plan. Use when rolling a change out behind a feature flag, when you're about to write a large amount of  |  |
+| [internal-work-progress-dashboard](../skills/productivity-office/internal-work-progress-dashboard/) | Build a private, centralized internal work-progress dashboard covering AI usage, GitHub activity, Vercel deployments, and delivery performance, with strict separation between personal data and any public template or skill. Use when someone wants one internal dashboard for their own usage, repositories, deployments, tasks, and performance statistics. |  |
+| [internal-work-progress-dashboard](../skills/productivity-office/internal-work-progress-dashboard/) | Build a private, centralized internal work-progress dashboard covering AI usage, GitHub activity, Vercel deployments, and delivery performance, with strict separation between personal data and any public template or skill. Use when someone wants one internal dashboard for their own usage, repositories, deployments, tasks, and performance statistics. |  |
 | [job-search-strategist](../skills/productivity-office/job-search-strategist/) | Build a targeted job search system with pipeline tracking, outreach scripts, and weekly operating cadence. |  |
 | [join-meeting](../skills/productivity-office/join-meeting/) | AgentCall (agentcall.dev) — Join a video meeting (Google Meet, Teams, Zoom) as an AI bot with voice and visual presence. Supports audio-only mode with voice intelligence (barge-in, interruptions), text-to-speech mode, and |  |
 | [knowledge-synthesis](../skills/productivity-office/knowledge-synthesis/) | Combines search results from multiple sources into coherent, deduplicated answers with source attribution. Handles confidence scoring based on freshness and authority, and summarizes large result sets effectively. |  |
