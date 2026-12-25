@@ -1,4 +1,4 @@
-# AIO Muse Skills — Priva Muse Skills
+# MuseSkill.id
 
 Website katalog statis ada di `index.html` (siap Vercel & GitHub Pages, tanpa build step), membaca `catalog.json`.
 
