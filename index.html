@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIO Muse Skills — by Dea Saka Kurnia Putra / Priva</title>
+<meta name="description" content="Katalog 3.399 skill Muse per kategori. Cari, saring, dan ambil skill yang kamu butuhkan dari GitHub DSKPutra.">
+<style>
+*{box-sizing:border-box}html,body{margin:0;max-width:100%;overflow-x:hidden}
+:root{--bg:#04110c;--bg2:#061a13;--panel:#071c14cc;--panel2:#0a2419;--line:#d4af3740;--line2:#9fd8c233;--gold:#d4af37;--gold2:#f3d27a;--emerald:#10b981;--mint:#6ee7b7;--silver:#c9d6e8;--blue:#7fb4d8;--text:#f2f5ef;--muted:#a9bcae}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(900px 480px at 85% -10%,#0e3b2a 0,transparent 60%),radial-gradient(800px 420px at -10% 20%,#0a2e3d 0,transparent 55%),linear-gradient(165deg,var(--bg),#030b08 70%);color:var(--text);line-height:1.55}
+a{color:var(--blue)}button,input,select{font:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+header{position:relative;padding:64px 0 38px;border-bottom:1px solid var(--line);background:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(#000 78%,transparent)}
+.badge{display:inline-block;background:transparent;color:var(--gold2);border:1px solid var(--gold);font-weight:700;border-radius:999px;padding:5px 16px;font-size:12px;letter-spacing:.22em}
+h1{font-size:clamp(40px,7vw,76px);line-height:1.02;margin:18px 0 12px;font-weight:800;letter-spacing:-.02em}
+h1 .lime{background:linear-gradient(92deg,var(--mint),var(--emerald) 55%,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .amber{background:linear-gradient(92deg,var(--gold),var(--gold2),var(--silver));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:clamp(16px,2.4vw,20px);color:var(--silver);max-width:760px;margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line2);border-radius:16px;padding:14px 20px;min-width:130px;backdrop-filter:blur(10px)}
+.stat b{display:block;font-size:27px;color:var(--gold2)}.stat span{font-size:13px;color:var(--muted)}
+.controls{position:sticky;top:0;z-index:5;background:#04110ce8;backdrop-filter:blur(12px);padding:16px 0;border-bottom:1px solid var(--line)}
+.controls .row{display:flex;flex-wrap:wrap;gap:10px}
+input[type=search]{flex:1 1 260px;min-width:0;background:var(--panel2);color:#fff;border:1px solid var(--line2);border-radius:999px;padding:12px 20px;outline:none}
+input[type=search]:focus{border-color:var(--gold)}
+select{background:var(--panel2);color:#fff;border:1px solid var(--line2);border-radius:999px;padding:12px 16px;max-width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{background:transparent;color:var(--silver);border:1px solid var(--line2);border-radius:999px;padding:6px 14px;cursor:pointer;font-size:14px;transition:.18s}
+.chip:hover{border-color:var(--gold);color:#fff}
+.chip[aria-pressed=true]{background:linear-gradient(92deg,#0c3b2a,#14532d);color:var(--gold2);border-color:var(--gold);font-weight:700}
+main{padding:28px 0 10px}
+.count{color:var(--muted);margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px}
+.card{background:linear-gradient(160deg,#0a2419,#06150f);border:1px solid var(--line2);border-radius:18px;padding:20px;text-align:left;color:inherit;cursor:pointer;width:100%;transition:.18s}
+.card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 14px 34px #00000055}
+.card .cat{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.card h3{margin:7px 0 8px;font-size:18px;word-break:break-word}
+.card p{margin:0;color:#b9c9bd;font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .note{margin-top:10px;font-size:12px;color:#f0c987}
+.pager{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin:30px 0}
+.pager button{background:transparent;color:var(--silver);border:1px solid var(--line2);border-radius:999px;padding:10px 20px;cursor:pointer}
+.pager button:hover:not(:disabled){border-color:var(--gold);color:#fff}
+.pager button:disabled{opacity:.35;cursor:default}
+dialog{border:1px solid var(--line);border-radius:22px;background:#071c14;color:var(--text);max-width:min(640px,92vw);width:100%;padding:28px;box-shadow:0 30px 80px #000c}
+dialog::backdrop{background:#010604cc;backdrop-filter:blur(4px)}
+dialog h2{margin:4px 0 8px;word-break:break-word}
+dialog code{display:block;background:#030d09;border:1px solid var(--line2);border-radius:14px;padding:14px;white-space:pre-wrap;word-break:break-all;font-size:13px;margin:14px 0;color:var(--mint)}
+.btn{display:inline-block;background:linear-gradient(92deg,var(--gold),var(--gold2));color:#171106;font-weight:800;border:0;border-radius:999px;padding:11px 22px;cursor:pointer;text-decoration:none;margin:4px 6px 4px 0}
+.btn.alt{background:transparent;color:var(--silver);border:1px solid var(--line2)}
+section.info{background:var(--panel);border:1px solid var(--line2);border-radius:22px;padding:26px;margin:26px 0}
+section.info h2{margin-top:0;color:var(--gold2)}
+.warn{border-left:4px solid var(--gold);background:#d4af3714;border-radius:12px;padding:14px 18px}
+footer{padding:30px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line2)}
+@media(max-width:640px){header{padding:44px 0 28px}.stat{min-width:calc(50% - 6px);flex:1}.controls{position:static}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<span class="badge">AIO · ALL IN ONE</span>
+<h1>AIO <span class="lime">Muse</span> <span class="amber">Skills</span></h1>
+<p class="sub">Semua skill Muse yang dimiliki <strong>Dea Saka Kurnia Putra</strong> bersama <strong>Priva</strong>, disusun per kategori. Cari, saring, lalu ambil skill yang kamu butuhkan langsung dari GitHub.</p>
+<div class="stats">
+<div class="stat"><b id="stat-total">…</b><span>total skill</span></div>
+<div class="stat"><b id="stat-cat">13</b><span>kategori</span></div>
+<div class="stat"><b>1 klik</b><span>salin perintah ambil</span></div>
+</div>
+</div></header>
+
+<div class="controls"><div class="wrap">
+<div class="row">
+<input type="search" id="q" placeholder="Cari skill… mis. humanizer, seo, docker, umrah" aria-label="Cari skill">
+<select id="cat" aria-label="Filter kategori"><option value="">Semua kategori</option></select>
+</div>
+<div class="chips" id="chips"></div>
+</div></div>
+
+<main class="wrap">
+<p class="count" id="count">Memuat katalog…</p>
+<div class="grid" id="grid"></div>
+<div class="pager">
+<button id="prev">← Sebelumnya</button><span id="pageinfo"></span><button id="next">Berikutnya →</button>
+</div>
+
+<section class="info">
+<h2>Cara ambil &amp; pasang</h2>
+<ol>
+<li>Klik kartu skill, lalu salin perintah <em>sparse-checkout</em> untuk mengambil satu folder skill saja, atau buka foldernya di GitHub.</li>
+<li>Salin folder skill (yang berisi <code>SKILL.md</code>) ke folder custom skills Muse kamu.</li>
+<li>Baca <code>SKILL.md</code>-nya, lalu minta Muse memakai skill itu.</li>
+</ol>
+<div class="warn"><strong>Scan dulu sebelum pakai.</strong> Skill adalah instruksi untuk agen dan sebagian berasal dari pihak ketiga. Repo ini sengaja tidak menyertakan file executable/script, <code>.env</code>, dan binary. Skill bertanda “script tidak disertakan” mungkin tidak lengkap — ambil script-nya hanya dari repo asal setelah kamu periksa sendiri. Jangan jalankan installer/self-update tanpa memeriksa isinya.</div>
+</section>
+
+<section class="info">
+<h2>Atribusi &amp; lisensi</h2>
+<p>Ini kurasi/mirror untuk kemudahan akses, bukan klaim bahwa semua skill adalah karya Dea Saka Kurnia Putra. Mayoritas berasal dari <a href="https://github.com/aicodedecode/awesome-muse-skills">aicodedecode/awesome-muse-skills</a>: skill original upstream berlisensi MIT, sedangkan skill impor mempertahankan lisensi masing-masing. Sebagian lain dipasang terpisah dari repo masing-masing. Selalu cek file <code>LICENSE</code>/<code>NOTICE</code> dan atribusi di folder skill sebelum memakai ulang.</p>
+<p>Repo: <a href="https://github.com/DSKPutra/priva-muse-skills">github.com/DSKPutra/priva-muse-skills</a></p>
+</section>
+</main>
+
+<footer><div class="wrap">AIO Muse Skills — by Dea Saka Kurnia Putra / Priva. Katalog dibuat dari <code>catalog.json</code> di repo ini.</div></footer>
+
+<dialog id="detail">
+<div class="cat" id="d-cat" style="font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#d4af37"></div>
+<h2 id="d-name"></h2>
+<p id="d-desc"></p>
+<p id="d-note" style="color:#f0c987"></p>
+<p>Path di GitHub: <a id="d-link" href="#" target="_blank" rel="noopener"></a></p>
+<code id="d-cmd"></code>
+<button class="btn" id="d-copy">Salin perintah ambil skill</button>
+<button class="btn alt" id="d-close">Tutup</button>
+<p id="d-copied" aria-live="polite"></p>
+</dialog>
+
+<script>
+const LABELS={"ai-agents":"AI & Agents","coding-devops":"Coding & DevOps","data-research":"Data & Research","design-ui-ux":"Design, UI & UX","marketing-content":"Marketing & Content","business-finance":"Business & Finance","productivity-office":"Productivity & Office","security-privacy":"Security & Privacy","education":"Education","health-lifestyle":"Health & Lifestyle","language-writing":"Language & Writing","media-creative":"Media & Creative","other":"Other"};
+const PAGE=48; let all=[],filtered=[],page=1,cat="",q="";
+const $=id=>document.getElementById(id);
+function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function apply(){
+  const needle=q.trim().toLowerCase();
+  filtered=all.filter(s=>(!cat||s.category===cat)&&(!needle||(s.name+" "+s.description+" "+s.category).toLowerCase().includes(needle)));
+  page=1;render();
+}
+function render(){
+  const pages=Math.max(1,Math.ceil(filtered.length/PAGE));
+  page=Math.min(page,pages);
+  const slice=filtered.slice((page-1)*PAGE,page*PAGE);
+  $("count").textContent=filtered.length.toLocaleString("id-ID")+" skill"+(cat?" di kategori "+LABELS[cat]:"")+(q?" untuk “"+q+"”":"");
+  $("grid").innerHTML=slice.map((s,i)=>`<button class="card" data-i="${(page-1)*PAGE+i}"><div class="cat">${esc(LABELS[s.category]||s.category)}</div><h3>${esc(s.name)}</h3><p>${esc(s.description||"Tanpa deskripsi.")}</p>${s.has_scripts_omitted?'<div class="note">⚠ script tidak disertakan di repo ini</div>':""}</button>`).join("")||"<p>Tidak ada skill yang cocok. Coba kata kunci lain.</p>";
+  $("pageinfo").textContent="Halaman "+page+" dari "+pages;
+  $("prev").disabled=page<=1;$("next").disabled=page>=pages;
+  document.querySelectorAll(".card").forEach(el=>el.addEventListener("click",()=>openDetail(filtered[+el.dataset.i])));
+}
+function openDetail(s){
+  if(!s)return;
+  $("d-cat").textContent=LABELS[s.category]||s.category;
+  $("d-name").textContent=s.name;
+  $("d-desc").textContent=s.description||"Tanpa deskripsi.";
+  $("d-note").textContent=s.has_scripts_omitted?"Catatan: skill ini aslinya punya script yang sengaja tidak disertakan di repo ini. Scan dulu sebelum mengambil script dari repo asal.":"";
+  const url="https://github.com/DSKPutra/priva-muse-skills/tree/main/"+s.path;
+  $("d-link").href=url;$("d-link").textContent=s.path;
+  $("d-cmd").textContent="git clone --depth 1 --filter=blob:none --sparse https://github.com/DSKPutra/priva-muse-skills.git\ncd priva-muse-skills\ngit sparse-checkout set "+s.path;
+  $("d-copied").textContent="";
+  $("detail").showModal();
+}
+$("d-close").addEventListener("click",()=>$("detail").close());
+$("d-copy").addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText($("d-cmd").textContent);$("d-copied").textContent="Perintah tersalin."}
+  catch(e){$("d-copied").textContent="Gagal menyalin otomatis — salin manual dari kotak perintah di atas."}
+});
+$("prev").addEventListener("click",()=>{page--;render();scrollTo({top:0,behavior:"smooth"})});
+$("next").addEventListener("click",()=>{page++;render();scrollTo({top:0,behavior:"smooth"})});
+let timer;$("q").addEventListener("input",e=>{clearTimeout(timer);timer=setTimeout(()=>{q=e.target.value;apply()},180)});
+$("cat").addEventListener("change",e=>{cat=e.target.value;syncChips();apply()});
+function syncChips(){document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.cat===cat?"true":"false"));$("cat").value=cat}
+fetch("catalog.json").then(r=>r.json()).then(data=>{
+  all=data.skills||[];
+  $("stat-total").textContent=(data.total_skills||all.length).toLocaleString("id-ID");
+  const cats=Object.keys(LABELS).filter(c=>(data.categories||{})[c]);
+  $("stat-cat").textContent=cats.length;
+  $("cat").innerHTML='<option value="">Semua kategori</option>'+cats.map(c=>`<option value="${c}">${LABELS[c]} (${data.categories[c]})</option>`).join("");
+  $("chips").innerHTML='<button class="chip" data-cat="" aria-pressed="true">Semua</button>'+cats.map(c=>`<button class="chip" data-cat="${c}" aria-pressed="false">${LABELS[c]} · ${data.categories[c]}</button>`).join("");
+  document.querySelectorAll(".chip").forEach(c=>c.addEventListener("click",()=>{cat=c.dataset.cat;syncChips();apply()}));
+  apply();
+}).catch(()=>{$("count").textContent="Katalog gagal dimuat. Buka catalog.json atau folder categories/ di repo GitHub."});
+</script>
+</body>
+</html>
